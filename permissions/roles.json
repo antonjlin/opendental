@@ -1,0 +1,78 @@
+{
+  "roles": {
+    "client:staff": {
+      "name": "Practice Staff",
+      "description": "Staff members with access to core practice features",
+      "features": {
+        "chat": {
+          "enabled": true,
+          "pms_integration": true
+        },
+        "tasks": {
+          "enabled": true
+        },
+        "verifications": {
+          "enabled": true
+        },
+        "posting": {
+          "enabled": true,
+          "uploads": true,
+          "eobs": true,
+          "report": true
+        },
+        "outstanding_claims": {
+          "enabled": true
+        },
+        "logins": {
+          "enabled": false
+        },
+        "practice_info": {
+          "enabled": false
+        },
+        "settings": {
+          "enabled": false
+        }
+      }
+    },
+    "client:admin": {
+      "name": "Practice Admin",
+      "description": "Administrators with full access to all practice features",
+      "features": {
+        "chat": {
+          "enabled": true,
+          "pms_integration": true
+        },
+        "tasks": {
+          "enabled": true
+        },
+        "verifications": {
+          "enabled": true
+        },
+        "posting": {
+          "enabled": true,
+          "uploads": true,
+          "eobs": true,
+          "report": true
+        },
+        "outstanding_claims": {
+          "enabled": true
+        },
+        "logins": {
+          "enabled": true
+        },
+        "practice_info": {
+          "enabled": true
+        },
+        "settings": {
+          "enabled": true
+        },
+        "analytics": {
+          "enabled": true
+        },
+        "bank": {
+          "enabled": true
+        }
+      }
+    }
+  }
+}
